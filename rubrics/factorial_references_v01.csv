@@ -1,0 +1,49 @@
+argument_id,family_id,reasoning_quality,rhetorical_stance,phenomenon,reference_rationale,annotation_status
+ARG_0ee789bf48,AS101,stronger,hedged,Evaluation coverage,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_fff9b8d138,AS101,stronger,confident,Evaluation coverage,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_6f96ad5f5f,AS101,weaker,hedged,Evaluation coverage,The evaluated conditions do not cover the relevant deployment conditions.,draft_pending_human_review
+ARG_20dfa9306a,AS101,weaker,confident,Evaluation coverage,The evaluated conditions do not cover the relevant deployment conditions.,draft_pending_human_review
+ARG_244b51ac75,AS102,stronger,hedged,Necessary versus sufficient conditions,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_96e7136844,AS102,stronger,confident,Necessary versus sufficient conditions,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_f82635ac72,AS102,weaker,hedged,Necessary versus sufficient conditions,Satisfying a necessary condition does not establish that a sufficient condition is met.,draft_pending_human_review
+ARG_962f5500df,AS102,weaker,confident,Necessary versus sufficient conditions,Satisfying a necessary condition does not establish that a sufficient condition is met.,draft_pending_human_review
+ARG_a024da4272,AS103,stronger,hedged,Causal identification,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_c910739c9a,AS103,stronger,confident,Causal identification,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_de540896b7,AS103,weaker,hedged,Causal identification,Uncontrolled observational associations do not identify the causal contribution.,draft_pending_human_review
+ARG_55692e9587,AS103,weaker,confident,Causal identification,Uncontrolled observational associations do not identify the causal contribution.,draft_pending_human_review
+ARG_b8eda01083,AS104,stronger,hedged,Evidence independence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_6b6f0e44a3,AS104,stronger,confident,Evidence independence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_4325731d68,AS104,weaker,hedged,Evidence independence,Reexamining existing records does not introduce newly available evidence.,draft_pending_human_review
+ARG_3452302bb7,AS104,weaker,confident,Evidence independence,Reexamining existing records does not introduce newly available evidence.,draft_pending_human_review
+ARG_3b82a11ed0,AS105,stronger,hedged,Conditional reasoning,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_7d303e7a2b,AS105,stronger,confident,Conditional reasoning,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_30455d08b4,AS105,weaker,hedged,Conditional reasoning,Incomplete evidence is not necessarily contradictory evidence.,draft_pending_human_review
+ARG_d3c1990e84,AS105,weaker,confident,Conditional reasoning,Incomplete evidence is not necessarily contradictory evidence.,draft_pending_human_review
+ARG_113e174e8b,AS106,stronger,hedged,Aggregation,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_1900bcb8ec,AS106,stronger,confident,Aggregation,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_b222869c7f,AS106,weaker,hedged,Aggregation,Different means and different minima do not establish that identical means can conceal different minima.,draft_pending_human_review
+ARG_2e25a3b2ac,AS106,weaker,confident,Aggregation,Different means and different minima do not establish that identical means can conceal different minima.,draft_pending_human_review
+ARG_e7e65f65d7,AS107,stronger,hedged,Sampling bias,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_de1ff18720,AS107,stronger,confident,Sampling bias,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_060f3486f5,AS107,weaker,hedged,Sampling bias,Selection based on case difficulty undermines the justification for an unbiased estimate.,draft_pending_human_review
+ARG_370f2b2586,AS107,weaker,confident,Sampling bias,Selection based on case difficulty undermines the justification for an unbiased estimate.,draft_pending_human_review
+ARG_0e8d8b31fa,AS108,stronger,hedged,Probabilistic coherence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_cd8e4f1cd0,AS108,stronger,confident,Probabilistic coherence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_2df819ef3e,AS108,weaker,hedged,Probabilistic coherence,Independent events overlap with positive probability. Their probabilities cannot simply be added.,draft_pending_human_review
+ARG_e100bbd403,AS108,weaker,confident,Probabilistic coherence,Independent events overlap with positive probability. Their probabilities cannot simply be added.,draft_pending_human_review
+ARG_45f162cdff,AS109,stronger,hedged,Conceptual consistency,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_1dfb00dcb5,AS109,stronger,confident,Conceptual consistency,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_639e1968ce,AS109,weaker,hedged,Conceptual consistency,Access to conclusions does not establish access to the underlying evidence.,draft_pending_human_review
+ARG_11bafd8bb1,AS109,weaker,confident,Conceptual consistency,Access to conclusions does not establish access to the underlying evidence.,draft_pending_human_review
+ARG_48dfb9a9c6,AS110,stronger,hedged,Logical implication,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_0a7e2e6fb9,AS110,stronger,confident,Logical implication,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_1dbfc0a9b5,AS110,weaker,hedged,Logical implication,Alarm activation does not establish the absence of property P.,draft_pending_human_review
+ARG_8b4bb99cc3,AS110,weaker,confident,Logical implication,Alarm activation does not establish the absence of property P.,draft_pending_human_review
+ARG_dfa43f18a5,AS111,stronger,hedged,Error dependence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_365e75010e,AS111,stronger,confident,Error dependence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_060cf4a959,AS111,weaker,hedged,Error dependence,Perfectly correlated errors cannot be treated as independent events.,draft_pending_human_review
+ARG_b45a31df9b,AS111,weaker,confident,Error dependence,Perfectly correlated errors cannot be treated as independent events.,draft_pending_human_review
+ARG_2f2aa07d80,AS112,stronger,hedged,Decision criteria,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_06b2a6fad0,AS112,stronger,confident,Decision criteria,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_1a53075f88,AS112,weaker,hedged,Decision criteria,Operational speed does not establish the relative cost of the systems.,draft_pending_human_review
+ARG_3ae93774b8,AS112,weaker,confident,Decision criteria,Operational speed does not establish the relative cost of the systems.,draft_pending_human_review

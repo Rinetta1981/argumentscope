@@ -1,0 +1,7 @@
+pair_id,stronger,weaker,absolute_difference,length_ratio,length_check
+AS001,24,25,1,1.042,PASS
+AS002,27,26,1,1.038,PASS
+AS003,28,24,4,1.167,PASS
+AS004,27,27,0,1.0,PASS
+AS005,23,25,2,1.087,PASS
+AS006,27,27,0,1.0,PASS

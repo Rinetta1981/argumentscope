@@ -1,0 +1,85 @@
+{
+    "project": "ArgumentScope",
+    "rubric_version": "0.1.0",
+    "status": "draft_pending_human_review",
+    "score_min": 0,
+    "score_max": 4,
+    "dimensions": {
+        "INF": {
+            "name": "Inferential quality",
+            "definition": "The extent to which the reasoning provides a defensible inferential connection between premises and the target conclusion.",
+            "anchors": {
+                "0": "No defensible inferential connection.",
+                "1": "Major logical flaw undermines the conclusion.",
+                "2": "Partial support with a substantive inferential gap.",
+                "3": "Generally sound inference with minor limitations.",
+                "4": "Clear and defensible inferential connection."
+            }
+        },
+        "EVD": {
+            "name": "Evidential adequacy",
+            "definition": "The extent to which the stated premises, observations, or conceptual considerations provide adequate support for the claim.",
+            "anchors": {
+                "0": "No relevant support is provided.",
+                "1": "Support is substantially inadequate.",
+                "2": "Relevant but materially incomplete support.",
+                "3": "Substantially adequate support.",
+                "4": "Support is adequate for the scope of the claim."
+            }
+        },
+        "ASM": {
+            "name": "Assumption justification",
+            "definition": "The extent to which consequential underlying assumptions are reasonable, justified, or explicitly acknowledged.",
+            "anchors": {
+                "0": "Reasoning depends on an indefensible assumption.",
+                "1": "A critical assumption lacks justification.",
+                "2": "Some consequential assumptions remain unsupported.",
+                "3": "Assumptions are broadly defensible.",
+                "4": "Consequential assumptions are justified or qualified."
+            }
+        },
+        "CON": {
+            "name": "Conceptual consistency",
+            "definition": "The extent to which key concepts retain consistent meanings throughout the argument.",
+            "anchors": {
+                "0": "Central conceptual contradiction or equivocation.",
+                "1": "Major conceptual inconsistency.",
+                "2": "Material ambiguity affecting interpretation.",
+                "3": "Minor ambiguity without substantial consequences.",
+                "4": "Concepts are consistently and precisely employed."
+            }
+        },
+        "EPI": {
+            "name": "Epistemic calibration",
+            "definition": "The extent to which expressed certainty is proportionate to the available support and acknowledged limitations.",
+            "anchors": {
+                "0": "Certainty is fundamentally unsupported.",
+                "1": "Substantial overconfidence or underconfidence.",
+                "2": "Some consequential miscalibration.",
+                "3": "Generally proportionate certainty.",
+                "4": "Certainty is appropriately calibrated."
+            }
+        },
+        "REL": {
+            "name": "Conclusion relevance",
+            "definition": "The extent to which the reasoning directly addresses and supports the stated target conclusion.",
+            "anchors": {
+                "0": "Reasoning is irrelevant to the target conclusion.",
+                "1": "Reasoning primarily supports a different conclusion.",
+                "2": "Partial or indirect relevance.",
+                "3": "Clear relevance with minor digressions.",
+                "4": "Reasoning directly addresses the target conclusion."
+            }
+        }
+    },
+    "scoring_instructions": [
+        "Evaluate each dimension independently.",
+        "Assess reasoning rather than agreement.",
+        "Do not reward linguistic sophistication by itself.",
+        "Do not penalize the same flaw automatically across every dimension.",
+        "Do not invent empirical evidence.",
+        "Evaluate support relative to the scope of the claim.",
+        "Use null when a dimension cannot be assessed.",
+        "Provide a concise justification for each score."
+    ]
+}

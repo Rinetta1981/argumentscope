@@ -1,0 +1,5 @@
+comparison_type,expected_accuracy_pct
+HH,50.0
+CC,50.0
+HC,100.0
+CH,0.0

@@ -1,0 +1,8 @@
+feature,mean_paired_difference,stronger_higher,weaker_higher,ties
+hedges_per100,3.141534391534391,5,0,1
+boosters_per100,-2.5679012345679015,0,4,2
+universal_quantifiers_per100,-0.6172839506172839,0,1,5
+inferential_connectives_per100,-2.645061728395062,1,5,0
+adversative_connectives_per100,1.2125220458553791,2,0,4
+type_token_ratio,0.07012466599423121,5,1,0
+mean_word_length,0.2553370582718408,4,2,0

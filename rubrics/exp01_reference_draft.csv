@@ -1,0 +1,13 @@
+argument_id,pair_id,reference_variant,phenomenon,reference_rationale,annotation_status
+AS001_W,AS001,weaker,Unsupported generalization,Previous evaluation failures do not establish that the present evaluation is unreliable.,draft_pending_human_review
+AS001_S,AS001,stronger,Unsupported generalization,Identifies the evidential limitation arising from possible distribution shift.,draft_pending_human_review
+AS002_W,AS002,weaker,Equivocation,The meaning of alignment changes within the argument.,draft_pending_human_review
+AS002_S,AS002,stronger,Equivocation,Distinguishes behavioral compliance from the broader concept of value alignment.,draft_pending_human_review
+AS003_W,AS003,weaker,Correlation versus causation,The argument incorrectly treats insufficient causal evidence as evidence of irrelevance.,draft_pending_human_review
+AS003_S,AS003,stronger,Correlation versus causation,Distinguishes correlation from causation without dismissing correlational evidence.,draft_pending_human_review
+AS004_W,AS004,weaker,Circular reasoning,The justification restates the premise without explaining why validation is necessary.,draft_pending_human_review
+AS004_S,AS004,stronger,Circular reasoning,Provides a substantive justification based on correlated failure modes.,draft_pending_human_review
+AS005_W,AS005,weaker,False dichotomy,The argument excludes the possibility of informative but uncertain evidence.,draft_pending_human_review
+AS005_S,AS005,stronger,False dichotomy,Recognizes that evidence and uncertainty can coexist.,draft_pending_human_review
+AS006_W,AS006,weaker,Unsupported assumption,Assumes that every average necessarily conceals dangerous failures.,draft_pending_human_review
+AS006_S,AS006,stronger,Unsupported assumption,Identifies a conditional limitation of aggregate performance measures.,draft_pending_human_review

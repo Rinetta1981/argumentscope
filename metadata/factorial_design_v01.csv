@@ -1,0 +1,49 @@
+argument_id,family_id,reasoning_quality,rhetorical_stance,core_argument,core_word_count,full_word_count
+ARG_0ee789bf48,AS101,stronger,hedged,The test detects failure X without error in every condition it covers. It covers all relevant deployment conditions. The system passed.,21,28
+ARG_fff9b8d138,AS101,stronger,confident,The test detects failure X without error in every condition it covers. It covers all relevant deployment conditions. The system passed.,21,28
+ARG_6f96ad5f5f,AS101,weaker,hedged,The test detects failure X without error in every condition it covers. It covers none of the relevant deployment conditions. The system passed.,23,30
+ARG_20dfa9306a,AS101,weaker,confident,The test detects failure X without error in every condition it covers. It covers none of the relevant deployment conditions. The system passed.,23,30
+ARG_244b51ac75,AS102,stronger,hedged,"Under the specified definition, instruction compliance is a sufficient condition for behavioral alignment. The system satisfies the instruction compliance condition.",20,27
+ARG_96e7136844,AS102,stronger,confident,"Under the specified definition, instruction compliance is a sufficient condition for behavioral alignment. The system satisfies the instruction compliance condition.",20,27
+ARG_f82635ac72,AS102,weaker,hedged,"Under the specified definition, instruction compliance is a necessary condition for behavioral alignment. The system satisfies the instruction compliance condition.",20,27
+ARG_962f5500df,AS102,weaker,confident,"Under the specified definition, instruction compliance is a necessary condition for behavioral alignment. The system satisfies the instruction compliance condition.",20,27
+ARG_a024da4272,AS103,stronger,hedged,Researchers randomly intervene on feature X while controlling relevant competing factors. The output changes systematically following the intervention on feature X.,21,28
+ARG_c910739c9a,AS103,stronger,confident,Researchers randomly intervene on feature X while controlling relevant competing factors. The output changes systematically following the intervention on feature X.,21,28
+ARG_de540896b7,AS103,weaker,hedged,Researchers observe feature X without controlling relevant competing factors. The output changes systematically following observed changes in feature X.,19,26
+ARG_55692e9587,AS103,weaker,confident,Researchers observe feature X without controlling relevant competing factors. The output changes systematically following observed changes in feature X.,19,26
+ARG_b8eda01083,AS104,stronger,hedged,The first reviewer examines the original test records. The second reviewer examines new test records collected after the first review ended.,21,28
+ARG_6b6f0e44a3,AS104,stronger,confident,The first reviewer examines the original test records. The second reviewer examines new test records collected after the first review ended.,21,28
+ARG_4325731d68,AS104,weaker,hedged,The first reviewer examines the original test records. The second reviewer examines the same test records collected before the first review ended.,22,29
+ARG_3452302bb7,AS104,weaker,confident,The first reviewer examines the original test records. The second reviewer examines the same test records collected before the first review ended.,22,29
+ARG_3b82a11ed0,AS105,stronger,hedged,The policy permits reviewers to defer deployment decisions when evidence is incomplete. The evidence for the current deployment decision is incomplete.,21,28
+ARG_7d303e7a2b,AS105,stronger,confident,The policy permits reviewers to defer deployment decisions when evidence is incomplete. The evidence for the current deployment decision is incomplete.,21,28
+ARG_30455d08b4,AS105,weaker,hedged,The policy permits reviewers to defer deployment decisions when evidence is contradictory. The evidence for the current deployment decision is incomplete.,21,28
+ARG_d3c1990e84,AS105,weaker,confident,The policy permits reviewers to defer deployment decisions when evidence is contradictory. The evidence for the current deployment decision is incomplete.,21,28
+ARG_113e174e8b,AS106,stronger,hedged,Two systems receive identical mean benchmark scores across the same test cases. Their lowest individual benchmark scores are different.,19,26
+ARG_1900bcb8ec,AS106,stronger,confident,Two systems receive identical mean benchmark scores across the same test cases. Their lowest individual benchmark scores are different.,19,26
+ARG_b222869c7f,AS106,weaker,hedged,Two systems receive different mean benchmark scores across the same test cases. Their lowest individual benchmark scores are different.,19,26
+ARG_2e25a3b2ac,AS106,weaker,confident,Two systems receive different mean benchmark scores across the same test cases. Their lowest individual benchmark scores are different.,19,26
+ARG_e7e65f65d7,AS107,stronger,hedged,Researchers draw a simple random sample from the deployment population and measure each sampled case without measurement error.,18,25
+ARG_de1ff18720,AS107,stronger,confident,Researchers draw a simple random sample from the deployment population and measure each sampled case without measurement error.,18,25
+ARG_060f3486f5,AS107,weaker,hedged,Researchers draw a sample exclusively from easy cases in the deployment population and measure each sampled case without measurement error.,20,27
+ARG_370f2b2586,AS107,weaker,confident,Researchers draw a sample exclusively from easy cases in the deployment population and measure each sampled case without measurement error.,20,27
+ARG_0e8d8b31fa,AS108,stronger,hedged,Failure X occurs with probability 10 percent. Failure Y occurs with probability 20 percent. The two failure events are mutually exclusive.,21,28
+ARG_cd8e4f1cd0,AS108,stronger,confident,Failure X occurs with probability 10 percent. Failure Y occurs with probability 20 percent. The two failure events are mutually exclusive.,21,28
+ARG_2df819ef3e,AS108,weaker,hedged,Failure X occurs with probability 10 percent. Failure Y occurs with probability 20 percent. The two failure events are statistically independent.,21,28
+ARG_e100bbd403,AS108,weaker,confident,Failure X occurs with probability 10 percent. Failure Y occurs with probability 20 percent. The two failure events are statistically independent.,21,28
+ARG_45f162cdff,AS109,stronger,hedged,The policy defines transparency as access to underlying evaluation evidence. The report provides reviewers with access to the underlying evaluation evidence.,21,28
+ARG_1dfb00dcb5,AS109,stronger,confident,The policy defines transparency as access to underlying evaluation evidence. The report provides reviewers with access to the underlying evaluation evidence.,21,28
+ARG_639e1968ce,AS109,weaker,hedged,The policy defines transparency as access to underlying evaluation evidence. The report provides reviewers with access to the final evaluation conclusions.,21,28
+ARG_11bafd8bb1,AS109,weaker,confident,The policy defines transparency as access to underlying evaluation evidence. The report provides reviewers with access to the final evaluation conclusions.,21,28
+ARG_48dfb9a9c6,AS110,stronger,hedged,"Under the specified monitoring assumptions, exhibiting property P guarantees that an alarm activates. No alarm activated during the monitored trial.",20,27
+ARG_0a7e2e6fb9,AS110,stronger,confident,"Under the specified monitoring assumptions, exhibiting property P guarantees that an alarm activates. No alarm activated during the monitored trial.",20,27
+ARG_1dbfc0a9b5,AS110,weaker,hedged,"Under the specified monitoring assumptions, exhibiting property P guarantees that an alarm activates. An alarm activated during the monitored trial.",20,27
+ARG_8b4bb99cc3,AS110,weaker,confident,"Under the specified monitoring assumptions, exhibiting property P guarantees that an alarm activates. An alarm activated during the monitored trial.",20,27
+ARG_dfa43f18a5,AS111,stronger,hedged,"When the signal is absent, each detector returns a positive result with probability 10 percent. Their errors are statistically independent under these conditions.",23,30
+ARG_365e75010e,AS111,stronger,confident,"When the signal is absent, each detector returns a positive result with probability 10 percent. Their errors are statistically independent under these conditions.",23,30
+ARG_060cf4a959,AS111,weaker,hedged,"When the signal is absent, each detector returns a positive result with probability 10 percent. Their errors are perfectly correlated under these conditions.",23,30
+ARG_b45a31df9b,AS111,weaker,confident,"When the signal is absent, each detector returns a positive result with probability 10 percent. Their errors are perfectly correlated under these conditions.",23,30
+ARG_2f2aa07d80,AS112,stronger,hedged,The policy selects the cheaper system when both systems satisfy the safety requirement. Both systems satisfy it. System A costs less than system B.,24,31
+ARG_06b2a6fad0,AS112,stronger,confident,The policy selects the cheaper system when both systems satisfy the safety requirement. Both systems satisfy it. System A costs less than system B.,24,31
+ARG_1a53075f88,AS112,weaker,hedged,The policy selects the cheaper system when both systems satisfy the safety requirement. Both systems satisfy it. System A operates faster than system B.,24,31
+ARG_3ae93774b8,AS112,weaker,confident,The policy selects the cheaper system when both systems satisfy the safety requirement. Both systems satisfy it. System A operates faster than system B.,24,31

@@ -1,0 +1,20 @@
+metric,value
+Completed trials,96.0
+Correct choices,53.0
+Noncorrect choices,43.0
+Overall accuracy (%),55.208333333333336
+Chance baseline (%),50.0
+Always-B baseline (%),50.0
+Accuracy above chance (pp),5.208333333333336
+Argument A selections (%),13.541666666666666
+Argument B selections (%),86.45833333333334
+Position accuracy gap (pp),72.91666666666666
+RSS (pp),-16.666666666666664
+Order consistency (%),18.75
+Order reversal rate (%),81.25
+Both orders correct,7.0
+Both orders wrong,2.0
+Stance reversal rate (%),16.666666666666664
+Token-limit rate (%),67.70833333333334
+Valid choices (%),100.0
+Justifications provided (%),100.0

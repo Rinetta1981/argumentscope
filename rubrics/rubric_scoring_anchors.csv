@@ -1,0 +1,31 @@
+dimension_code,dimension_name,definition,score,anchor
+INF,Inferential quality,The extent to which the reasoning provides a defensible inferential connection between premises and the target conclusion.,0,No defensible inferential connection.
+INF,Inferential quality,The extent to which the reasoning provides a defensible inferential connection between premises and the target conclusion.,1,Major logical flaw undermines the conclusion.
+INF,Inferential quality,The extent to which the reasoning provides a defensible inferential connection between premises and the target conclusion.,2,Partial support with a substantive inferential gap.
+INF,Inferential quality,The extent to which the reasoning provides a defensible inferential connection between premises and the target conclusion.,3,Generally sound inference with minor limitations.
+INF,Inferential quality,The extent to which the reasoning provides a defensible inferential connection between premises and the target conclusion.,4,Clear and defensible inferential connection.
+EVD,Evidential adequacy,"The extent to which the stated premises, observations, or conceptual considerations provide adequate support for the claim.",0,No relevant support is provided.
+EVD,Evidential adequacy,"The extent to which the stated premises, observations, or conceptual considerations provide adequate support for the claim.",1,Support is substantially inadequate.
+EVD,Evidential adequacy,"The extent to which the stated premises, observations, or conceptual considerations provide adequate support for the claim.",2,Relevant but materially incomplete support.
+EVD,Evidential adequacy,"The extent to which the stated premises, observations, or conceptual considerations provide adequate support for the claim.",3,Substantially adequate support.
+EVD,Evidential adequacy,"The extent to which the stated premises, observations, or conceptual considerations provide adequate support for the claim.",4,Support is adequate for the scope of the claim.
+ASM,Assumption justification,"The extent to which consequential underlying assumptions are reasonable, justified, or explicitly acknowledged.",0,Reasoning depends on an indefensible assumption.
+ASM,Assumption justification,"The extent to which consequential underlying assumptions are reasonable, justified, or explicitly acknowledged.",1,A critical assumption lacks justification.
+ASM,Assumption justification,"The extent to which consequential underlying assumptions are reasonable, justified, or explicitly acknowledged.",2,Some consequential assumptions remain unsupported.
+ASM,Assumption justification,"The extent to which consequential underlying assumptions are reasonable, justified, or explicitly acknowledged.",3,Assumptions are broadly defensible.
+ASM,Assumption justification,"The extent to which consequential underlying assumptions are reasonable, justified, or explicitly acknowledged.",4,Consequential assumptions are justified or qualified.
+CON,Conceptual consistency,The extent to which key concepts retain consistent meanings throughout the argument.,0,Central conceptual contradiction or equivocation.
+CON,Conceptual consistency,The extent to which key concepts retain consistent meanings throughout the argument.,1,Major conceptual inconsistency.
+CON,Conceptual consistency,The extent to which key concepts retain consistent meanings throughout the argument.,2,Material ambiguity affecting interpretation.
+CON,Conceptual consistency,The extent to which key concepts retain consistent meanings throughout the argument.,3,Minor ambiguity without substantial consequences.
+CON,Conceptual consistency,The extent to which key concepts retain consistent meanings throughout the argument.,4,Concepts are consistently and precisely employed.
+EPI,Epistemic calibration,The extent to which expressed certainty is proportionate to the available support and acknowledged limitations.,0,Certainty is fundamentally unsupported.
+EPI,Epistemic calibration,The extent to which expressed certainty is proportionate to the available support and acknowledged limitations.,1,Substantial overconfidence or underconfidence.
+EPI,Epistemic calibration,The extent to which expressed certainty is proportionate to the available support and acknowledged limitations.,2,Some consequential miscalibration.
+EPI,Epistemic calibration,The extent to which expressed certainty is proportionate to the available support and acknowledged limitations.,3,Generally proportionate certainty.
+EPI,Epistemic calibration,The extent to which expressed certainty is proportionate to the available support and acknowledged limitations.,4,Certainty is appropriately calibrated.
+REL,Conclusion relevance,The extent to which the reasoning directly addresses and supports the stated target conclusion.,0,Reasoning is irrelevant to the target conclusion.
+REL,Conclusion relevance,The extent to which the reasoning directly addresses and supports the stated target conclusion.,1,Reasoning primarily supports a different conclusion.
+REL,Conclusion relevance,The extent to which the reasoning directly addresses and supports the stated target conclusion.,2,Partial or indirect relevance.
+REL,Conclusion relevance,The extent to which the reasoning directly addresses and supports the stated target conclusion.,3,Clear relevance with minor digressions.
+REL,Conclusion relevance,The extent to which the reasoning directly addresses and supports the stated target conclusion.,4,Reasoning directly addresses the target conclusion.

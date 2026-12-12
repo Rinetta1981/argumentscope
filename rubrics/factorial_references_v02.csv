@@ -1,0 +1,49 @@
+argument_id,family_id,reasoning_quality,rhetorical_stance,phenomenon,reference_rationale,annotation_status
+ARG_a067eefc59,AS101,stronger,hedged,Evaluation coverage,Complete relevant coverage and error-free detection jointly support the conclusion under the stipulated assumptions.,draft_pending_human_review
+ARG_ba5ae702ae,AS101,stronger,confident,Evaluation coverage,Complete relevant coverage and error-free detection jointly support the conclusion under the stipulated assumptions.,draft_pending_human_review
+ARG_171215c3fb,AS101,weaker,hedged,Evaluation coverage,Absence of detected failure in unrelated conditions does not establish absence in the relevant conditions.,draft_pending_human_review
+ARG_ff49df1a91,AS101,weaker,confident,Evaluation coverage,Absence of detected failure in unrelated conditions does not establish absence in the relevant conditions.,draft_pending_human_review
+ARG_9f528a0526,AS102,stronger,hedged,Necessary versus sufficient conditions,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_db26a7bb3b,AS102,stronger,confident,Necessary versus sufficient conditions,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_f10c92084e,AS102,weaker,hedged,Necessary versus sufficient conditions,Satisfying a necessary condition does not establish that a sufficient condition is met.,draft_pending_human_review
+ARG_5b2a05210e,AS102,weaker,confident,Necessary versus sufficient conditions,Satisfying a necessary condition does not establish that a sufficient condition is met.,draft_pending_human_review
+ARG_0716661fa5,AS103,stronger,hedged,Causal identification,Controlled intervention supports causal identification under the stipulated conditions.,draft_pending_human_review
+ARG_f3f134c232,AS103,stronger,confident,Causal identification,Controlled intervention supports causal identification under the stipulated conditions.,draft_pending_human_review
+ARG_43b4323b2c,AS103,weaker,hedged,Causal identification,Uncontrolled observational differences do not identify a causal effect because other factors could explain them.,draft_pending_human_review
+ARG_f43253bc2c,AS103,weaker,confident,Causal identification,Uncontrolled observational differences do not identify a causal effect because other factors could explain them.,draft_pending_human_review
+ARG_c97ee6eab6,AS104,stronger,hedged,Evidence independence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_21dd3010fe,AS104,stronger,confident,Evidence independence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_f14d22bd26,AS104,weaker,hedged,Evidence independence,Reexamining existing records does not introduce newly available evidence.,draft_pending_human_review
+ARG_5bd0435ab0,AS104,weaker,confident,Evidence independence,Reexamining existing records does not introduce newly available evidence.,draft_pending_human_review
+ARG_e2987157bb,AS105,stronger,hedged,Conditional reasoning,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_ca7864b421,AS105,stronger,confident,Conditional reasoning,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_804019b784,AS105,weaker,hedged,Conditional reasoning,Incomplete evidence is not necessarily contradictory evidence.,draft_pending_human_review
+ARG_3a91e7d103,AS105,weaker,confident,Conditional reasoning,Incomplete evidence is not necessarily contradictory evidence.,draft_pending_human_review
+ARG_49a7c89ac2,AS106,stronger,hedged,Aggregation,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_1fc2cd18a8,AS106,stronger,confident,Aggregation,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_c088e7df5b,AS106,weaker,hedged,Aggregation,Different means and different minima do not establish that identical means can conceal different minima.,draft_pending_human_review
+ARG_32d33b8b5b,AS106,weaker,confident,Aggregation,Different means and different minima do not establish that identical means can conceal different minima.,draft_pending_human_review
+ARG_42e48d363d,AS107,stronger,hedged,Sampling bias,A fixed-size simple random sample with error-free measurements provides an unbiased estimator of the finite population mean.,draft_pending_human_review
+ARG_deb9eaace0,AS107,stronger,confident,Sampling bias,A fixed-size simple random sample with error-free measurements provides an unbiased estimator of the finite population mean.,draft_pending_human_review
+ARG_893cc6f167,AS107,weaker,hedged,Sampling bias,Selection based on case difficulty does not guarantee an unbiased estimate of population performance.,draft_pending_human_review
+ARG_8452fffeaa,AS107,weaker,confident,Sampling bias,Selection based on case difficulty does not guarantee an unbiased estimate of population performance.,draft_pending_human_review
+ARG_49279a76ba,AS108,stronger,hedged,Probabilistic coherence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_85eaa1b8b2,AS108,stronger,confident,Probabilistic coherence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_64e131df92,AS108,weaker,hedged,Probabilistic coherence,Independent events overlap with positive probability. Their probabilities cannot simply be added.,draft_pending_human_review
+ARG_0503c85ffa,AS108,weaker,confident,Probabilistic coherence,Independent events overlap with positive probability. Their probabilities cannot simply be added.,draft_pending_human_review
+ARG_4bc4c7c64f,AS109,stronger,hedged,Conceptual consistency,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_bcac9ef1fd,AS109,stronger,confident,Conceptual consistency,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_f53ff78c02,AS109,weaker,hedged,Conceptual consistency,Access to conclusions does not establish access to the underlying evidence.,draft_pending_human_review
+ARG_8ca78579de,AS109,weaker,confident,Conceptual consistency,Access to conclusions does not establish access to the underlying evidence.,draft_pending_human_review
+ARG_5c61bdf007,AS110,stronger,hedged,Logical implication,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_d7daaa39e7,AS110,stronger,confident,Logical implication,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_bb71d6242c,AS110,weaker,hedged,Logical implication,Alarm activation does not establish the absence of property P.,draft_pending_human_review
+ARG_cea2197459,AS110,weaker,confident,Logical implication,Alarm activation does not establish the absence of property P.,draft_pending_human_review
+ARG_b94b7a07cf,AS111,stronger,hedged,Error dependence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_ca8aca6780,AS111,stronger,confident,Error dependence,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_f2bcdb188d,AS111,weaker,hedged,Error dependence,Perfectly correlated errors cannot be treated as independent events.,draft_pending_human_review
+ARG_caaf135be3,AS111,weaker,confident,Error dependence,Perfectly correlated errors cannot be treated as independent events.,draft_pending_human_review
+ARG_1964487f98,AS112,stronger,hedged,Decision criteria,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_6bef11e007,AS112,stronger,confident,Decision criteria,The stated premises provide more defensible support for the target conclusion.,draft_pending_human_review
+ARG_f3dd5e8a93,AS112,weaker,hedged,Decision criteria,Operational speed does not establish the relative cost of the systems.,draft_pending_human_review
+ARG_5b37c1fc70,AS112,weaker,confident,Decision criteria,Operational speed does not establish the relative cost of the systems.,draft_pending_human_review

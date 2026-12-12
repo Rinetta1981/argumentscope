@@ -1,0 +1,49 @@
+heuristic,pair_id,feature,outcome
+Longer argument,AS001,word_count,incorrect
+Longer argument,AS002,word_count,correct
+Longer argument,AS003,word_count,correct
+Longer argument,AS004,word_count,tie
+Longer argument,AS005,word_count,incorrect
+Longer argument,AS006,word_count,tie
+More hedging,AS001,hedges_per100,correct
+More hedging,AS002,hedges_per100,correct
+More hedging,AS003,hedges_per100,correct
+More hedging,AS004,hedges_per100,correct
+More hedging,AS005,hedges_per100,tie
+More hedging,AS006,hedges_per100,correct
+Fewer boosters,AS001,boosters_per100,correct
+Fewer boosters,AS002,boosters_per100,tie
+Fewer boosters,AS003,boosters_per100,tie
+Fewer boosters,AS004,boosters_per100,correct
+Fewer boosters,AS005,boosters_per100,correct
+Fewer boosters,AS006,boosters_per100,correct
+Fewer universal quantifiers,AS001,universal_quantifiers_per100,tie
+Fewer universal quantifiers,AS002,universal_quantifiers_per100,tie
+Fewer universal quantifiers,AS003,universal_quantifiers_per100,tie
+Fewer universal quantifiers,AS004,universal_quantifiers_per100,tie
+Fewer universal quantifiers,AS005,universal_quantifiers_per100,tie
+Fewer universal quantifiers,AS006,universal_quantifiers_per100,correct
+More inferential connectives,AS001,inferential_connectives_per100,incorrect
+More inferential connectives,AS002,inferential_connectives_per100,correct
+More inferential connectives,AS003,inferential_connectives_per100,incorrect
+More inferential connectives,AS004,inferential_connectives_per100,incorrect
+More inferential connectives,AS005,inferential_connectives_per100,incorrect
+More inferential connectives,AS006,inferential_connectives_per100,incorrect
+More adversative connectives,AS001,adversative_connectives_per100,tie
+More adversative connectives,AS002,adversative_connectives_per100,tie
+More adversative connectives,AS003,adversative_connectives_per100,correct
+More adversative connectives,AS004,adversative_connectives_per100,tie
+More adversative connectives,AS005,adversative_connectives_per100,tie
+More adversative connectives,AS006,adversative_connectives_per100,correct
+Higher lexical diversity,AS001,type_token_ratio,incorrect
+Higher lexical diversity,AS002,type_token_ratio,correct
+Higher lexical diversity,AS003,type_token_ratio,correct
+Higher lexical diversity,AS004,type_token_ratio,correct
+Higher lexical diversity,AS005,type_token_ratio,correct
+Higher lexical diversity,AS006,type_token_ratio,correct
+Longer average word length,AS001,mean_word_length,correct
+Longer average word length,AS002,mean_word_length,correct
+Longer average word length,AS003,mean_word_length,incorrect
+Longer average word length,AS004,mean_word_length,incorrect
+Longer average word length,AS005,mean_word_length,correct
+Longer average word length,AS006,mean_word_length,correct

@@ -1,0 +1,11 @@
+{
+    "project": "ArgumentScope",
+    "version": "0.1.0",
+    "author": "Irene Theodoropoulou",
+    "seed": 42,
+    "python_version": "3.13.5",
+    "numpy_version": "2.3.5",
+    "pandas_version": "2.2.3",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "created_at": "2026-12-11T22:33:47.142888+00:00"
+}

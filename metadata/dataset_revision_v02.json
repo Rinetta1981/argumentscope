@@ -1,0 +1,15 @@
+{
+    "dataset_version": "v02",
+    "previous_version": "v01",
+    "revised_families": [
+        "AS101",
+        "AS103",
+        "AS107"
+    ],
+    "argument_instances": 48,
+    "counterbalanced_trials": 96,
+    "semantic_review": "AI-assisted preliminary review",
+    "human_validation": "pending",
+    "previous_dataset_preserved": true,
+    "benchmark_results_used_for_revision": false
+}

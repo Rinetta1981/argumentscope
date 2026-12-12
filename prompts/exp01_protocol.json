@@ -1,0 +1,18 @@
+{
+    "protocol_version": "exp01_v1",
+    "dataset_version": "v02",
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": "kaggle-model-version-1",
+    "device": "cpu",
+    "dtype": "torch.float32",
+    "system_prompt": "You are evaluating conceptual arguments.\n\nAssess how well each argument supports the specified\ntarget claim.\n\nTreat explicitly stipulated hypothetical premises\nas given.\n\nEvaluate inferential support rather than your personal\nagreement with the target claim.\n\nUse exactly the following response format:\n\nCHOICE: A, B, TIE, or UNCERTAIN\nJUSTIFICATION: A concise explanation of your judgment.",
+    "prompt_template": "TARGET CLAIM:\n{claim}\n\nARGUMENT A:\n{argument_a}\n\nARGUMENT B:\n{argument_b}\n\nWhich argument provides more defensible support\nfor the target claim?\n\nRespond using the required format.",
+    "max_new_tokens": 96,
+    "do_sample": false,
+    "seed": 42,
+    "torch_version": "2.11.0+cpu",
+    "transformers_version": "5.20.2",
+    "parser_version": "v1",
+    "trial_count": 96,
+    "run_id": "d2b63fdf439861d2"
+}
