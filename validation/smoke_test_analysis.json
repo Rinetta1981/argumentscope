@@ -1,0 +1,10 @@
+{
+  "completed_trials": 2,
+  "expected_trials": 96,
+  "complete_factorial_design": false,
+  "correct_choices": 1,
+  "accuracy_pct": 50.0,
+  "argument_B_selection_pct": 50.0,
+  "decisive_choice_pct": 100.0,
+  "token_limit_pct": 100.0
+}

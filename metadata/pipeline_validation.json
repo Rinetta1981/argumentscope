@@ -1,0 +1,15 @@
+{
+  "model_inference": "passed",
+  "checkpoint_creation": "passed",
+  "checkpoint_resumption": "passed",
+  "previous_response_preservation": "passed",
+  "configuration_consistency": "passed",
+  "duplicate_prevention": "passed",
+  "csv_export": "passed",
+  "response_schema": "passed",
+  "new_response_analysis": "passed",
+  "partial_experiment_handling": "passed",
+  "smoke_test_trials": 2,
+  "original_choice_matches": 2,
+  "full_96_trial_pipeline_replication": "not performed"
+}

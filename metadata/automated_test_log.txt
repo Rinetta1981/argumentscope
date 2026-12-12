@@ -1,0 +1,8 @@
+test_inference_dry_run (test_pipeline.ArgumentScopeTests.test_inference_dry_run) ... ok
+test_partial_run (test_pipeline.ArgumentScopeTests.test_partial_run) ... ok
+test_quantitative_reproducibility (test_pipeline.ArgumentScopeTests.test_quantitative_reproducibility) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.659s
+
+OK
